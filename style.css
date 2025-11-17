@@ -50,12 +50,14 @@
     justify-content: center;
     align-items: center;
 }
+
 .text {
     justify-content: center;
     align-items: center;
     margin-left: 46px;
-    
+
 }
+
 .box {
     width: 410px;
     height: 250px;
@@ -68,6 +70,13 @@
     align-items: center;
 }
 
+.usrname{
+     margin: 0px 0px 0px 0px;
+}
+
+.psswrd{
+    margin: 0px 0px 0px 0px;
+}
 .uname {
     margin: 11px 0PX 0px 30px;
     height: 30px;
@@ -86,6 +95,7 @@
     height: 30px;
     border: 2px solid black;
 }
+
 .submitt {
     margin: 25px 0px 0px 150px;
     background-color: blue;
