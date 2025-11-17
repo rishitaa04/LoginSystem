@@ -1,8 +1,95 @@
-.box{
+/* .main{ */
+    /* display: ; */
+    /* align-items: center; */
+/* } */
+
+/* .main { */
+    /* height: 100vh; full page height */
+    /* display: flex; */
+    /* justify-content: center; horizontally center */
+    /* align-items: center; vertically center */
+    /* background-color: #f2f2f2; */
+/* } */
+
+
+/* .box{ */
+    /* width: 410px; */
+    /* height: 250px; */
+    /* background-color: beige; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* display: contents; */
+
+/* } */
+/* .username{ */
+    /* display: flex; */
+/* } */
+
+/* .uname{ */
+    /* flex: auto; */
+    /* display: flex; */
+    /* margin: 12px; */
+    /* height: 30px; */
+    /* border: 2px solid black; */
+/* } */
+
+/* .password{ */
+    /* margin: 12x; */
+    /* height: 30px; */
+    /* display: flex; */
+/* } */
+/* .submitt{ */
+    /* justify-content: center; */
+    /* margin: 20px 0px 0px 65px; */
+    /* background-color: blue; */
+/* } */
+
+.main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text {
+    justify-content: center;
+    align-items: center;
+    margin-left: 46px;
+    
+}
+.box {
     width: 410px;
     height: 250px;
     background-color: beige;
-
+    padding: 20px;
 }
 
+.username {
+    display: flex;
+    align-items: center;
+}
 
+.uname {
+    margin: 11px 0PX 0px 30px;
+    height: 30px;
+    border: 2px solid black;
+}
+
+.password {
+    display: flex;
+    align-items: center;
+    margin: 12px;
+    height: 30px;
+}
+
+.pwd{
+    margin: 11px 0PX 0px 21px;
+    height: 30px;
+    border: 2px solid black;
+}
+.submitt {
+    margin: 25px 0px 0px 150px;
+    background-color: blue;
+    color: white;
+    padding: 8px 16px 6px 12px;
+    border-radius: 10px;
+}
